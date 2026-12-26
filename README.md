@@ -4,32 +4,36 @@
 
 **Craig Hoenderop** · Independent concept. Not affiliated with SpaceX.
 
-*Repository preamble (26 Dec 2026). This README describes what the study covers — it is not the paper itself. No item in this design is locked, and the study paper and economics sections are not published yet.*
+*Repository preamble (26 Dec 2026). This README describes what the two-phase proposal covers — it is not the paper itself. No item in this design is locked, and the Section 1 economics and full study paper are not published yet.*
 
 ---
 
-## Two distinct concepts, combined in one study
+## A two-phase proposal
 
-This study combines two separate engineering ideas that are kept distinct so each can be evaluated on its own terms:
+This study frames the **Tile-Free Cargo Fleet** as two distinct, sequential phases so the orbital refuelling infrastructure and the tile-free cargo operations are never blurred together:
 
-1. **Tile-Free Cargo** — An uncrewed, no-TPS, no-ceramic-tile cargo variant of Starship based on **Block 3 Ship (Starship V3)** with a **split nose cone**. Removing ceramic tiles eliminates hand-fitted tile installation, tile replacement, and the heat-shield tile inspection labour line entirely.
-2. **Backburn** — Propulsive deceleration before atmospheric entry using propellant supplied by an orbital depot, reducing entry heating instead of relying on a ceramic heat shield.
+### Phase 1 — Orbital infrastructure and tanker refuelling
+- Place the orbital propellant depot in LEO and operate the tanker cadence required to fill and hold propellant on orbit.
+- Propellant cost per litre and per tonne at the depot is driven by tanker reuse cadence and boil-off management.
 
-**How they fit together:** This repository studies the combined architecture — a **tile-free cargo ship** that uses **orbital-depot-supplied backburn propellant** for return.
+### Phase 2 — Tile-Free Cargo operations and backburn return
+- Fly uncrewed, no-ceramic-tile cargo ships based on **Block 3 Ship (Starship V3)** with a **split nose cone** to deliver payload to orbit.
+- After payload deployment, each cargo ship takes on propellant from the Phase 1 depot and performs a **propulsive backburn** before atmospheric entry instead of relying on ceramic heat-shield tiles.
+- Removing ceramic tiles zeros out the ceramic-tile inspection and replacement labour line (`0 h` / `$0`; post-backburn structural/hull inspection remains `UNKNOWN`).
 
 ---
 
 ## Working economics baseline (preamble only — not locked)
 
 - **Reuse cadence baseline:** **10 cycles per ship** is the working baseline for the study's economics.
-- **Tile inspection labour:** **Zeroed out (`0 h` / `$0`)** for the ceramic-tile line because the cargo ship carries no tiles (post-backburn structural/hull inspection remains `UNKNOWN`).
+- **Tile inspection labour:** **Zeroed out (`0 h` / `$0`)** for the ceramic-tile line because Phase 2 cargo ships carry no tiles.
 - **Linked reference inputs (existing repositories):**
-  - Orbital propellant pricing basis: [`Craignut/MLI-Boiloff-Study`](https://github.com/Craignut/MLI-Boiloff-Study) (`01_LEO_Propellant_Cost_Per_Litre_Rev1.0.md`, `02_Passive_Boiloff_Daily_Costing_Rev1.3.md`) and [`Craignut/starship-station`](https://github.com/Craignut/starship-station) (`Booster_Station_Rev1.6.md`).
+  - Phase 1 depot & propellant pricing basis: [`Craignut/MLI-Boiloff-Study`](https://github.com/Craignut/MLI-Boiloff-Study) (`01_LEO_Propellant_Cost_Per_Litre_Rev1.0.md`, `02_Passive_Boiloff_Daily_Costing_Rev1.3.md`) and [`Craignut/starship-station`](https://github.com/Craignut/starship-station) (`Booster_Station_Rev1.6.md`).
   - Baseline tiled-ship heat-shield inspection labour: [`Craignut/starship-thermal-body`](https://github.com/Craignut/starship-thermal-body) (`Ship_Station_Sodium_Chill_Hull_SCHT_06_Polish_Rev0.2.md`).
 
 ---
 
 ## Status
 
-- **Current contents:** Preamble `README.md` only.
+- **Current contents:** Two-phase preamble `README.md` only.
 - **Not yet published:** Section 1 (10-cycle economics), full study paper (PDF + Markdown), and chronological Blender `bpy` renders await Craig Hoenderop's sign-off.
